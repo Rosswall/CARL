@@ -1,0 +1,61 @@
+{
+    "_checkpoint": {
+        "global_record": {},
+        "progress": [
+            9,
+            10000
+        ],
+        "records": [
+            {
+                "timestamp": "route_Town01_00.xml_route0_10_29_17_37_35",
+                "index": 0,
+                "route_id": "RouteScenario_0_rep0"
+            },
+            {
+                "timestamp": "route_Town01_00.xml_route1_10_29_17_41_38",
+                "index": 1,
+                "route_id": "RouteScenario_1_rep0"
+            },
+            {
+                "timestamp": "route_Town01_00.xml_route2_10_29_17_41_57",
+                "index": 2,
+                "route_id": "RouteScenario_2_rep0"
+            },
+            {
+                "timestamp": "route_Town01_00.xml_route3_10_29_17_42_15",
+                "index": 3,
+                "route_id": "RouteScenario_3_rep0"
+            },
+            {
+                "timestamp": "route_Town01_00.xml_route4_10_29_17_42_43",
+                "index": 4,
+                "route_id": "RouteScenario_4_rep0"
+            },
+            {
+                "timestamp": "route_Town01_00.xml_route5_10_29_17_43_04",
+                "index": 5,
+                "route_id": "RouteScenario_5_rep0"
+            },
+            {
+                "timestamp": "route_Town01_00.xml_route6_10_29_17_43_22",
+                "index": 6,
+                "route_id": "RouteScenario_6_rep0"
+            },
+            {
+                "timestamp": "route_Town01_00.xml_route7_10_29_17_43_43",
+                "index": 7,
+                "route_id": "RouteScenario_7_rep0"
+            },
+            {
+                "timestamp": "route_Town01_00.xml_route8_10_29_17_44_02",
+                "index": 8,
+                "route_id": "RouteScenario_8_rep0"
+            }
+        ]
+    },
+    "entry_status": "Started",
+    "eligible": false,
+    "sensors": [],
+    "values": [],
+    "labels": []
+}

@@ -1,0 +1,71 @@
+{
+    "_checkpoint": {
+        "global_record": {},
+        "progress": [
+            11,
+            10000
+        ],
+        "records": [
+            {
+                "timestamp": "route_Town01_00.xml_route0_11_14_14_03_35",
+                "index": 0,
+                "route_id": "RouteScenario_0_rep0"
+            },
+            {
+                "timestamp": "route_Town01_00.xml_route1_11_14_14_05_15",
+                "index": 1,
+                "route_id": "RouteScenario_1_rep0"
+            },
+            {
+                "timestamp": "route_Town01_00.xml_route2_11_14_14_09_21",
+                "index": 2,
+                "route_id": "RouteScenario_2_rep0"
+            },
+            {
+                "timestamp": "route_Town01_00.xml_route3_11_14_14_13_22",
+                "index": 3,
+                "route_id": "RouteScenario_3_rep0"
+            },
+            {
+                "timestamp": "route_Town01_00.xml_route4_11_14_14_25_27",
+                "index": 4,
+                "route_id": "RouteScenario_4_rep0"
+            },
+            {
+                "timestamp": "route_Town01_00.xml_route5_11_14_14_29_28",
+                "index": 5,
+                "route_id": "RouteScenario_5_rep0"
+            },
+            {
+                "timestamp": "route_Town01_00.xml_route6_11_14_14_33_32",
+                "index": 6,
+                "route_id": "RouteScenario_6_rep0"
+            },
+            {
+                "timestamp": "route_Town01_00.xml_route7_11_14_14_37_36",
+                "index": 7,
+                "route_id": "RouteScenario_7_rep0"
+            },
+            {
+                "timestamp": "route_Town01_00.xml_route8_11_14_14_41_40",
+                "index": 8,
+                "route_id": "RouteScenario_8_rep0"
+            },
+            {
+                "timestamp": "route_Town01_00.xml_route9_11_14_14_45_48",
+                "index": 9,
+                "route_id": "RouteScenario_9_rep0"
+            },
+            {
+                "timestamp": "route_Town01_00.xml_route10_11_14_14_49_58",
+                "index": 10,
+                "route_id": "RouteScenario_10_rep0"
+            }
+        ]
+    },
+    "entry_status": "Started",
+    "eligible": false,
+    "sensors": [],
+    "values": [],
+    "labels": []
+}
